@@ -16,7 +16,7 @@ const WhatWeDoSection = () => {
           <h2 className="font-inter-tight text-sm tracking-tighter text-white sm:text-base">
             Our Services
           </h2>
-          <h3 className="mt-2 max-w-full font-inter-tight text-[clamp(2.5rem,7vw,8rem)] leading-[0.9] tracking-tighter text-white lg:mt-0 lg:text-8xl">
+          <h3 className="mt-2 max-w-full font-inter-tight text-[clamp(2rem,6.4vw,8rem)] leading-[0.9] tracking-tighter text-white lg:mt-0 lg:text-8xl">
             What We Do
           </h3>
         </div>
@@ -34,12 +34,12 @@ const WhatWeDoSection = () => {
                 >
                   <span
                     data-service-number
-                    className="lg:w-40 font-inter-tight text-3xl md:text-5xl tracking-tighter text-white"
+                    className="lg:w-40 font-inter-tight text-2xl md:text-5xl tracking-tighter text-white"
                   >
                     {item.id}
                   </span>
                   <div className="flex-1 flex items-center flex-col">
-                    <h5 className="font-inter-tight text-3xl md:text-5xl tracking-tighter text-white">
+                    <h5 className="font-inter-tight text-2xl md:text-5xl tracking-tighter text-white">
                       {item.category}
                     </h5>
                   </div>
@@ -69,7 +69,7 @@ const WhatWeDoSection = () => {
                   data-service-content
                   className="px-5 lg:ml-40 lg:mr-40"
                 >
-                  <div className="mt-12 flex gap-4">
+                  <div className="mt-12 flex flex-col md:flex-row gap-4">
                     {item.images.map((picture, imageIndex) => (
                       <div
                         key={`${item.id}-${imageIndex}`}

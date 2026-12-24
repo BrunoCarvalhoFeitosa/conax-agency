@@ -114,7 +114,7 @@ const Footer = () => {
           <h6 className="font-inter-tight text-[32vw] lg:text-[32vw] xl:text-[33vw] 2xl:text-[22vw] tracking-tighter leading-0 text-zinc-800">
             Conax
           </h6>
-          <sup className="-translate-y-7 md:-translate-y-12 lg:-translate-y-16 xl:-translate-y-20 font-inter-tight md:text-[7vw] xl:text-[5vw] tracking-tighter text-zinc-800">
+          <sup className="-translate-y-7 md:-translate-y-12 lg:-translate-y-16 xl:-translate-y-20 font-inter-tight text-[7vw] xl:text-[5vw] tracking-tighter text-zinc-800">
             ®
           </sup>
         </div>

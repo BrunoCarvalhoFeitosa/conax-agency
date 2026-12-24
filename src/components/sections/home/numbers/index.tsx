@@ -15,7 +15,7 @@ const NumberSection = () => {
           <h2 className="font-inter-tight text-sm tracking-tighter text-white sm:text-base">
            Our results
           </h2>
-          <h3 className="mt-2 max-w-full font-inter-tight text-[clamp(2.5rem,7vw,8rem)] leading-[0.9] tracking-tighter text-white lg:mt-0 lg:text-8xl">
+          <h3 className="mt-2 max-w-full font-inter-tight text-[clamp(2rem,6.4vw,8rem)] leading-[0.9] tracking-tighter text-white lg:mt-0 lg:text-8xl">
             Numbers that speak
           </h3>
           <p className="mt-5 max-w-md tracking-tighter text-white">

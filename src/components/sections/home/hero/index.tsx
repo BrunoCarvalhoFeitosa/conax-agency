@@ -133,10 +133,10 @@ const HomeHeroSection = () => {
               />
             </div>
           </div>
-          <div className="mt-64 flex flex-col gap-8 xl:mt-0 2xl:mt-64">
+          <div className="mt-25 flex flex-col gap-8 xl:mt-0 2xl:mt-64">
             <div
               data-hero-showreel
-              className="relative h-50 w-60 overflow-hidden rounded-xl shadow-2xl will-change-transform"
+              className="relative h-30 w-40 md:h-50 md:w-60 overflow-hidden rounded-xl shadow-2xl will-change-transform"
             >
               <Image
                 ref={showreelImageRef}
