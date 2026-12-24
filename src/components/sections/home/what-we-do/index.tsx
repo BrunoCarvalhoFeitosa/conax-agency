@@ -30,7 +30,7 @@ const WhatWeDoSection = () => {
               >
                 <div
                   data-service-header
-                  className="px-5 flex justify-between items-cente"
+                  className="px-5 flex justify-between items-center"
                 >
                   <span
                     data-service-number
