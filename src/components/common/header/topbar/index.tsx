@@ -23,7 +23,7 @@ const HeaderTopBar = () => {
               data-topbar-item
               className="absolute inset-0 flex items-center justify-center"
             >
-              <span className="text-[10px] tracking-tighter text-white">
+              <span className="text-[8px] md:text-[10px] tracking-tighter text-white">
                 {item}
               </span>
             </div>
