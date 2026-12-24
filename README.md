@@ -32,7 +32,7 @@
 ### Home
 Página totalmente responsiva, se adapta a qualquer tamanho de tela.
 
-https://github.com/user-attachments/assets/4dd611ae-9bc5-4d78-858c-3579f90849d3
+https://github.com/user-attachments/assets/73613a0b-ab1c-4dea-9817-088fa1dc76e5
 
 ### Feito com
 
