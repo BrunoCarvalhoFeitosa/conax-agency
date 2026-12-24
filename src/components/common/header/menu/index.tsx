@@ -37,7 +37,7 @@ const HeaderMenu = () => {
             return (
               <li
                 key={i}
-                className="group py-1 flex items-start font-inter-tight text-4xl font-bold tracking-tighter text-black border-b overflow-hidden"
+                className="group py-1 flex items-start font-inter-tight text-xl md:text-4xl font-bold tracking-tighter text-black border-b overflow-hidden"
               >
                 <a
                   href={`#${targetId}`}
