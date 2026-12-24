@@ -98,7 +98,7 @@ const WhatWeDoSection = () => {
                       {item.categories.map((category, index) => (
                         <li
                           key={index}
-                          className="py-2 px-4 bg-[#1C1C1C] rounded-full text-[10px] md:text-xs uppercase tracking-tighter text-white"
+                          className="py-2 px-4 w-fit bg-[#1C1C1C] rounded-full text-[10px] md:text-xs uppercase tracking-tighter text-white"
                         >
                           {category}
                         </li>
