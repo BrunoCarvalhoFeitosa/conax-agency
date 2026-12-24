@@ -94,7 +94,7 @@ const WhatWeDoSection = () => {
                     <span className="-ml-1 mb-2 text-sm tracking-tighter text-white">
                       Categories
                     </span>
-                    <ul className="-ml-2 flex items-center gap-1">
+                    <ul className="-ml-2 flex flex-col md:flex-row items-center gap-1">
                       {item.categories.map((category, index) => (
                         <li
                           key={index}
